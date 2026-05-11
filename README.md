@@ -15,7 +15,7 @@ Ecco gli strumenti che uso quotidianamente per i miei studi e progetti:
 ---
 
 ### 📊 Statistiche GitHub
-![Stats di Davide](https://github-stats-alpha.vercel.app/api?username=davideconforte&show_icons=true&theme=radical)
+![Stats di Davide](https://github-stats-alpha.vercel.app/api?username=davideconforte&show_icons=true&theme=radical&cache_bust=1)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=davideconforte&theme=radical)
 
